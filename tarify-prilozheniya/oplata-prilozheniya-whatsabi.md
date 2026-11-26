@@ -2,7 +2,7 @@
 
 Оплата приложения Олчат WABA производится по счёту. Для получения счёта необходимо написать нам в чат поддержки, перейдя в него из главного окна приложения:
 
-<figure><img src="../.gitbook/assets/image (55).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/{A58ABBB2-7F4F-4C8F-A7D4-A3F4014C6FC8}.png" alt=""><figcaption></figcaption></figure>
 
 В сообщении пришлите следующие данные:
 
