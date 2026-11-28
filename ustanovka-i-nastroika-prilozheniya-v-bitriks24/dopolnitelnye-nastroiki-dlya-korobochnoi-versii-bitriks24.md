@@ -18,7 +18,9 @@
 >
 > imsqs.bitrix.info, imsqs-ru.bitrix.info – Серверы очередей для ботов и открытых линий
 >
-> oauth.bitrix.info – Сервер REST авторизацииmarketplace.1c-bitrix.ru – Marketplace
+> oauth.bitrix.info – Сервер REST авторизации
+>
+> marketplace.1c-bitrix.ru – Marketplace
 
 **Порты. Какие входящие сетевые соединения ожидает сервер:**
 
