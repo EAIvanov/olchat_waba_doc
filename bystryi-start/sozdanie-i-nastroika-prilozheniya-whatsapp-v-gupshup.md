@@ -24,11 +24,11 @@
 
 <figure><img src="../.gitbook/assets/image (157).png" alt=""><figcaption></figcaption></figure>
 
-Далее, перейдите на вкладку «Настройки» и нажмите на кнопку «Добавить партнёра»:
+Перейдите на вкладку «Настройки» и нажмите на кнопку «Добавить партнёра»:
 
 <figure><img src="../.gitbook/assets/image (158).png" alt=""><figcaption></figcaption></figure>
 
-В поле ввода партнёрского ID (идентификатора) введите значение `88` и нажмите на кнопку для подтверждения добавления. Это ID нашей компании, его необходимо вводить чтобы вы смогли подключиться к нашему приложению для интеграции.
+В поле ввода партнёрского ID (идентификатора) введите значение `88` и нажмите на кнопку для подтверждения добавления. Это идентификатор компании, необходимый для подключения приложения к интеграции Олчат WABA.
 
 <figure><img src="../.gitbook/assets/image (159).png" alt=""><figcaption></figcaption></figure>
 
@@ -40,7 +40,7 @@
 
 ### Подключение приложения к аккаунту Meta\*
 
-Для подключения приложения WhatsApp к аккаунту Meta\*, в личном кабинете Gupshup перейдите на страницу Дашборд. Напротив нужного приложения нажмите на кнопку «В прямом эфире»:
+Для подключения приложения WhatsApp к аккаунту Meta\* в личном кабинете Gupshup перейдите на страницу Дашборд. Напротив нужного приложения нажмите на кнопку «В прямом эфире»:
 
 <figure><img src="../.gitbook/assets/image (165).png" alt=""><figcaption></figcaption></figure>
 
@@ -48,7 +48,7 @@
 
 <figure><img src="../.gitbook/assets/image (166).png" alt=""><figcaption></figcaption></figure>
 
-Далее следуйте пошаговой инструкции на экране:
+Следуйте пошаговой инструкции на экране:
 
 <figure><img src="../.gitbook/assets/image (167).png" alt=""><figcaption></figcaption></figure>
 
@@ -56,15 +56,15 @@
 
 <figure><img src="../.gitbook/assets/image (168).png" alt=""><figcaption></figcaption></figure>
 
-Внизу страницы нажмите на кнопку чтобы перейти к следующей странице настроек:
+Внизу страницы нажмите на кнопку, чтобы перейти к следующей странице настроек:
 
 <figure><img src="../.gitbook/assets/image (169).png" alt=""><figcaption></figcaption></figure>
 
-На странице 2 введите ваши контактные данные, для связи с вами по вопросам, касающимся бизнес-аккаунта WhatsApp:
+Укажите контактные данные для связи по вопросам, связанным с бизнес-аккаунтом WhatsApp:
 
 <figure><img src="../.gitbook/assets/image (171).png" alt=""><figcaption></figcaption></figure>
 
-На странице 3 проверьте контактные данные и нажмите на кнопку «Подтвердить»:
+На странице 3 проверьте контактные данные и нажмите на кнопку **Подтвердить**:
 
 <figure><img src="../.gitbook/assets/image (173).png" alt=""><figcaption></figcaption></figure>
 
@@ -72,7 +72,7 @@
 
 <figure><img src="../.gitbook/assets/image (174).png" alt=""><figcaption></figcaption></figure>
 
-Нажмите продолжить как ...
+Нажмите **Продолжить как ...**
 
 <figure><img src="../.gitbook/assets/image (175).png" alt=""><figcaption></figcaption></figure>
 
@@ -88,7 +88,7 @@
 
 <figure><img src="../.gitbook/assets/image (179).png" alt=""><figcaption></figcaption></figure>
 
-Укажите имя пользователя для аккаунта WhatsApp Business, заполните отображаемое имя профиля, укажите категорию услуг. При необходимости заполните описание компании и адрес сайта. Нажмите на кнопку «Далее»:
+Укажите имя пользователя для аккаунта WhatsApp Business, заполните отображаемое имя профиля, укажите категорию услуг. При необходимости заполните описание компании и адрес сайта. Нажмите на кнопку **Далее**:
 
 <figure><img src="../.gitbook/assets/image (183).png" alt=""><figcaption></figcaption></figure>
 
@@ -102,7 +102,7 @@
 
 <figure><img src="../.gitbook/assets/image (72).png" alt=""><figcaption></figcaption></figure>
 
-Выберите номер телефона, который будет связан с приложением и нажмите на кнопку «Подтвердить»:
+Выберите номер телефона, который будет связан с приложением, и нажмите на кнопку **Подтвердить**:
 
 <figure><img src="../.gitbook/assets/image (73).png" alt=""><figcaption></figcaption></figure>
 
@@ -114,6 +114,6 @@
 
 <figure><img src="../.gitbook/assets/image (76).png" alt=""><figcaption></figcaption></figure>
 
-Следующий этап — [установка приложения Whatsabi](../ustanovka-i-nastroika-prilozheniya-v-bitriks24/ustanovka-prilozheniya.md) на портал Битрикс24.
+Следующий этап — [установка приложения Олчат WABA](../ustanovka-i-nastroika-prilozheniya-v-bitriks24/ustanovka-prilozheniya.md) на портал Битрикс24.
 
 _(\*) Meta Platforms Inc. признана экстремистской организацией; её деятельность по реализации Facebook и Instagram запрещена в РФ. На деятельность мессенджера WhatsApp указанный судебный запрет не распространяется._
