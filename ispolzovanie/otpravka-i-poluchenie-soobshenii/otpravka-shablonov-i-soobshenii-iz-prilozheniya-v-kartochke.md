@@ -24,7 +24,7 @@
 
 ### Шаблоны
 
-Если вы хотите начать новый диалог с клиентом, отправьте ему шаблонное сообщение. Шаблонные сообщения – это сообщения добавленные в кабинете GupShup и заранее согласованные с Meta\* . Подробнее про создание и управление шаблонами сообщений в статье [sozdanie-i-upravlenie-shablonami-soobshenii](../../lichnyi-kabinet-gupshup/sozdanie-i-upravlenie-shablonami-soobshenii/ "mention")
+Если вы хотите начать новый диалог с клиентом, отправьте ему шаблонное сообщение. Шаблонные сообщения – это сообщения добавленные в кабинете Gupshup и заранее согласованные с Meta\* . Подробнее про создание и управление шаблонами сообщений в статье [sozdanie-i-upravlenie-shablonami-soobshenii](../../lichnyi-kabinet-gupshup/sozdanie-i-upravlenie-shablonami-soobshenii/ "mention")
 
 После выбора нужного шаблона он отобразится в окне предпросмотра:
 

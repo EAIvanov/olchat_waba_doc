@@ -13,14 +13,12 @@
 Откройте приложение Олчат WABA.
 
 Сделать это можно, выбрав приложение в левом меню портала Битрикс24, либо воспользоваться списком установленных приложений через Маркетплейс.
-
-<figure><img src="../.gitbook/assets/image (139).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 Выберите коннектор и нажмите «Права доступа к коннектору».
 
-<figure><img src="../.gitbook/assets/image (320).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (2).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -57,14 +55,12 @@
 Откройте приложение Олчат WABA.
 
 Сделать это можно, выбрав приложение в левом меню портала Битрикс24, либо воспользоваться списком установленных приложений через Маркетплейс.
-
-<figure><img src="../.gitbook/assets/image (143).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
 Выберите «Настройки» на главной странице приложения.
 
-<figure><img src="../.gitbook/assets/image (324).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -99,8 +95,6 @@
 
 {% step %}
 Нажмите на «<img src="../.gitbook/assets/image (309).png" alt="" data-size="line">», затем выберите «Доступ».
-
-<figure><img src="../.gitbook/assets/image (335).png" alt="" width="375"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -121,8 +115,6 @@
 {% stepper %}
 {% step %}
 Откройте приложение Олчат WABA.
-
-<figure><img src="../.gitbook/assets/image (172).png" alt=""><figcaption></figcaption></figure>
 
 Нажмите на иконку шестерни после названия открытой линии и перейдите в настройки.
 {% endstep %}
@@ -222,7 +214,7 @@
 
 Из верхнего меню выберите «Настройки», затем «Права доступа к CRM».
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1).png" alt="" width="227"><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1).png" alt="" width="227"><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}
@@ -230,7 +222,7 @@
 
 Для использования приложения сотруднику необходимо установить права на **Изменение** лида или сделки. Установите соответствующие права для выбранных ролей.
 
-<figure><img src="../.gitbook/assets/image (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image (1) (1) (1) (1) (1).png" alt=""><figcaption></figcaption></figure>
 
 При необходимости можно удалить имеющиеся настройки прав и добавить новые. Чтобы добавить новые права, нажмите «+» в конце списка роле&#x439;**,** выберите из структуры компании нужный отдел или сотрудника и присвойте ему необходимую роль. Нажмите на кнопку «Сохранить».
 {% endstep %}

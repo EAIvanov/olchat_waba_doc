@@ -30,7 +30,7 @@
 
 ### Отправка шаблонного сообщения
 
-Если вы хотите начать новый диалог с клиентом и у вас не отрыто 24-х часовое окно переписки с клиентом, отправьте ему шаблонное сообщение. Шаблонные сообщения – это сообщения добавленные в кабинете GupShup и заранее согласованные с Meta\* . Подробнее про создание и управление шаблонами сообщений в статье [sozdanie-i-upravlenie-shablonami-soobshenii](../../lichnyi-kabinet-gupshup/sozdanie-i-upravlenie-shablonami-soobshenii/ "mention").
+Если вы хотите начать новый диалог с клиентом и у вас не отрыто 24-х часовое окно переписки с клиентом, отправьте ему шаблонное сообщение. Шаблонные сообщения – это сообщения добавленные в кабинете Gupshup и заранее согласованные с Meta\* . Подробнее про создание и управление шаблонами сообщений в статье [sozdanie-i-upravlenie-shablonami-soobshenii](../../lichnyi-kabinet-gupshup/sozdanie-i-upravlenie-shablonami-soobshenii/ "mention").
 
 Для отправки шаблонного сообщения, его необходимо заранее сформировать. Подробнее о том, как сформировать шаблон в статье [poluchenie-parametrov-shablonov.md](../../vozmozhnosti/poluchenie-parametrov-shablonov.md "mention").
 

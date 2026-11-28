@@ -5,7 +5,7 @@
 * [Тарифы и стоимость](tarify-prilozheniya/README.md)
   * [Оплата приложения Олчат WABA](tarify-prilozheniya/oplata-prilozheniya-whatsabi.md)
   * [Copy of Оплата приложения Олчат WABA](tarify-prilozheniya/copy-of-oplata-prilozheniya-whatsabi.md)
-  * [Пополнение баланса через представителя и в личном кабинете GupShup](tarify-prilozheniya/popolnenie-balansa-cherez-predstavitelya-i-v-lichnom-kabinete-gupshup.md)
+  * [Пополнение баланса через представителя и в личном кабинете Gupshup](tarify-prilozheniya/popolnenie-balansa-cherez-predstavitelya-i-v-lichnom-kabinete-gupshup.md)
 * [Блокировка аккаунта](blokirovka-akkaunta.md)
 * [Правила эффективного взаимодействия со службой поддержки](pravila-effektivnogo-vzaimodeistviya-so-sluzhboi-podderzhki.md)
 
@@ -14,10 +14,10 @@
 * [Последовательность подключения](bystryi-start/posledovatelnost-podklyucheniya.md)
 * [Чек-лист до запуска WABA](bystryi-start/chek-list-do-zapuska-waba.md)
 * [Copy of Чек-лист до запуска WABA](bystryi-start/copy-of-chek-list-do-zapuska-waba.md)
-* [Регистрация в GupShup](bystryi-start/copy-of-registraciya-v-gupshup.md)
-* [Создание и настройка приложения WhatsApp в GupShup](bystryi-start/sozdanie-i-nastroika-prilozheniya-whatsapp-v-gupshup.md)
+* [Регистрация в Gupshup](bystryi-start/copy-of-registraciya-v-gupshup.md)
+* [Создание и настройка приложения WhatsApp в Gupshup](bystryi-start/sozdanie-i-nastroika-prilozheniya-whatsapp-v-gupshup.md)
 * [Добавление компании в Business Manager](bystryi-start/podtverzhdenie-kompanii-v-facebook-business-manager.md)
-* [Перенос номера с провайдером GupShup](bystryi-start/perenos-nomera-s-provaiderom-gupshup.md)
+* [Перенос номера с провайдером Gupshup](bystryi-start/perenos-nomera-s-provaiderom-gupshup.md)
 * [Перенос номера от другого провайдера](bystryi-start/perenos-nomera.md)
 * [MM Lite](bystryi-start/mm-lite.md)
 
@@ -35,7 +35,7 @@
 
 ## ЛИЧНЫЙ КАБИНЕТ GupShup
 
-* [Интерфейс GupShup](lichnyi-kabinet-gupshup/interfeis-gupshup.md)
+* [Интерфейс Gupshup](lichnyi-kabinet-gupshup/interfeis-gupshup.md)
 * [Создание и управление шаблонами сообщений](lichnyi-kabinet-gupshup/sozdanie-i-upravlenie-shablonami-soobshenii/README.md)
   * [Описание категорий шаблонов](lichnyi-kabinet-gupshup/sozdanie-i-upravlenie-shablonami-soobshenii/opisanie-kategorii-shablonov.md)
   * [Причины отклонения шаблонов и рекомендации по их исправлению](lichnyi-kabinet-gupshup/sozdanie-i-upravlenie-shablonami-soobshenii/prichiny-otkloneniya-shablonov-i-rekomendacii-po-ikh-ispravleniyu.md)
@@ -44,7 +44,7 @@
 ## Верификация
 
 * [Порядок действий для прохождения процедуры верификации](verifikaciya/poryadok-deistvii-dlya-prokhozhdeniya-procedury-verifikacii.md)
-* [Синяя галочка WhatsApp - что это и как получить?](verifikaciya/sinyaya-galochka-whatsapp-chto-eto-i-kak-poluchit.md)
+* [Синяя галочка WhatsApp — что это и как получить?](verifikaciya/sinyaya-galochka-whatsapp-chto-eto-i-kak-poluchit.md)
 * [Лимиты на отправку сообщений через WhatsApp Business API](verifikaciya/limity-na-otpravku-soobshenii-cherez-whatsapp-business-api.md)
 * [Лимиты на отправку шаблонных сообщений](verifikaciya/limity-na-otpravku-shablonnykh-soobshenii.md)
 

@@ -6,15 +6,13 @@
 {% step %}
 **Откройте приложение Олчат WABA.**
 
-Для этого выберите приложение в левом меню портала Битрикс24:
-
-<figure><img src="../.gitbook/assets/image (85).png" alt=""><figcaption></figcaption></figure>
+Для этого выберите приложение в левом меню портала Битрикс24.
 {% endstep %}
 
 {% step %}
 **В открывшемся окне выберите «Подключить WhatsApp Business API».**
 
-<figure><img src="../.gitbook/assets/image (297).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
 {% endstep %}
 
 {% step %}

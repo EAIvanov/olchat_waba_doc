@@ -8,7 +8,7 @@
 
 ## Создание шаблонов
 
-Для создания шаблонов необходимо перейти в личный кабинет провайдера GupShup. Подробнее можно ознакомиться [здесь](../../lichnyi-kabinet-gupshup/sozdanie-i-upravlenie-shablonami-soobshenii/).
+Для создания шаблонов необходимо перейти в личный кабинет провайдера Gupshup. Подробнее можно ознакомиться [здесь](../../lichnyi-kabinet-gupshup/sozdanie-i-upravlenie-shablonami-soobshenii/).
 
 ## Включение встроенной панели шаблонов в чатах
 
@@ -16,10 +16,10 @@
 
 1.  Перейдите в настройки приложения.<br>
 
-    <figure><img src="../../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
 2.  Откройте вкладку **Виджеты**.<br>
 
-    <figure><img src="../../.gitbook/assets/image (1).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (1) (1).png" alt=""><figcaption></figcaption></figure>
 3. Найдите пункт **Виджет отправки шаблонов для ОЛ** и включите его.
 
 ## Отправка шаблонов из чата Открытой линии
@@ -27,10 +27,10 @@
 1. Откройте нужный чат.
 2.  В поле ввода сообщения нажмите на иконку выбора шаблонов (сетка / 4 квадратика).<br>
 
-    <figure><img src="../../.gitbook/assets/image (3).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (3) (1).png" alt=""><figcaption></figcaption></figure>
 3.  Выберите раздел **Олчат WABA — отправка сообщений**.<br>
 
-    <figure><img src="../../.gitbook/assets/image (4).png" alt=""><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/image (4) (1).png" alt=""><figcaption></figcaption></figure>
 4. Выберите шаблон и заполните параметры.
 5. При необходимости отредактируйте сообщение и отправьте.
 
