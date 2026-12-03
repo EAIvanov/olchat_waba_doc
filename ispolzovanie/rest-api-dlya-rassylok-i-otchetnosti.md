@@ -179,8 +179,11 @@ curl -X POST 'https://waba.olchat.io/rest/client/v2/messages.stats.get/' \
 | template\_language | str | Язык шаблона, по умолчанию `ru` |
 | template\_params | list | Значения параметров шаблона по умолчанию |
 | reply\_window\_hours | int | Окно ожидания ответа, по умолчанию 72 часа |
+| header\_media | str | Ссылка `https://` на картинку, видео или документ — для шаблона с медиа-заголовком, одна на всю рассылку |
+| header\_media\_filename | str | Имя файла, которое увидят абоненты, — только для шаблона с документом |
+| header\_location | object | Геопозиция `{latitude, longitude, name, address}` — для шаблона с геопозицией в заголовке |
 
-Число значений в `template_params` проверяется по составу шаблона: несовпадение отклоняется с ошибкой `template_params_mismatch`. Шаблоны с медиа-заголовком в рассылках пока не поддерживаются — `campaigns.create` отклоняет их с `template_media_not_supported`; такие сообщения отправляйте по одному через `messages.send.template`.
+Число значений в `template_params` проверяется по составу шаблона: несовпадение отклоняется с ошибкой `template_params_mismatch`. Для шаблона с медиа-заголовком файл или геопозиция передаются при создании рассылки по тем же правилам, что в `messages.send.template`, и уходят всем получателям; ошибки в них отклоняются сразу, до создания черновика.
 
 ### Загрузка получателей
 
@@ -290,7 +293,6 @@ curl -X POST 'https://waba.olchat.io/rest/client/v2/messages.stats.get/' \
 | template\_media\_required | 400 | Шаблон с медиа-заголовком отправлен без `header_media` или `header_location` |
 | invalid\_header\_media | 400 | `header_media` не `https://`-ссылка или передан для шаблона без медиа-заголовка; `header_media_filename` передан не для шаблона с документом |
 | invalid\_header\_location | 400 | `header_location` неполный, с координатами вне диапазона или передан для шаблона без геопозиции |
-| template\_media\_not\_supported | 400 | Рассылка по шаблону с медиа-заголовком |
 | line\_not\_active | 403 | Линия не подключена или оплата просрочена |
 | templates\_unavailable | 503 | Список шаблонов у провайдера временно недоступен, повторите позже |
 | provider\_error | 502 | Провайдер отклонил отправку |
