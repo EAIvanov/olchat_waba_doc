@@ -34,11 +34,11 @@ ID файла можно посмотреть в Битрикс.Диске. ID �
 2. Выберите «Поделиться».
 3. Нажмите «Получить публичную ссылку».
 
-<div align="center"><img src="https://docs.olchat.io/~gitbook/image?url=https%3A%2F%2F2213176759-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-LcuJc7XlLhpPyLWZz1s%252Fuploads%252F8HEg7MKVdFbATqJwbezH%252F%25D0%25A1%25D0%25BA%25D1%2580%25D0%25B8%25D0%25BD%25D1%2588%25D0%25BE%25D1%2582%252011.07.25_20.57.38.png%3Falt%3Dmedia%26token%3D84d98bdc-c8dc-4c13-a3d3-4e51472a1485&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=5613d367&#x26;sv=2" alt=""></div>
+<div align="center"><img src="../.gitbook/assets/disk-poluchit-publichnuyu-ssylku.png" alt=""></div>
 
-В окне получения короткой ссылки нажмите <img src="https://docs.olchat.io/~gitbook/image?url=https%3A%2F%2F2213176759-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-LcuJc7XlLhpPyLWZz1s%252Fuploads%252FRXZoV6L28RHBldrvs6cN%252Ffree-icon-copy-126498.png%3Falt%3Dmedia%26token%3D0117d382-bc46-4f81-8015-125613a2b00e&#x26;width=40&#x26;dpr=4&#x26;quality=100&#x26;sign=aff0c44d&#x26;sv=2" alt="" data-size="line">, чтобы скопировать её. Нажав на <img src="https://docs.olchat.io/~gitbook/image?url=https%3A%2F%2F2213176759-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-LcuJc7XlLhpPyLWZz1s%252Fuploads%252Fz5CqLLDcnphAPbEJmCId%252Ffree-icon-gear-1160356.png%3Falt%3Dmedia%26token%3D9b2b1cb0-e8e3-4ee9-90de-b20df706283b&#x26;width=40&#x26;dpr=4&#x26;quality=100&#x26;sign=5a36bc24&#x26;sv=2" alt="" data-size="line">, вы также можете задать срок действия данной ссылки и защитить её паролем. Нажмите «Сохранить».
+В окне получения короткой ссылки нажмите <img src="../.gitbook/assets/ikonka-kopirovat.png" alt="" data-size="line">, чтобы скопировать её. Нажав на <img src="../.gitbook/assets/ikonka-nastroiki.png" alt="" data-size="line">, вы также можете задать срок действия данной ссылки и защитить её паролем. Нажмите «Сохранить».
 
-<div align="center"><img src="https://docs.olchat.io/~gitbook/image?url=https%3A%2F%2F2213176759-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-LcuJc7XlLhpPyLWZz1s%252Fuploads%252F1lIT9IP1WCsPxTkiNmnI%252F%25D0%25A1%25D0%25BA%25D1%2580%25D0%25B8%25D0%25BD%25D1%2588%25D0%25BE%25D1%2582%252011.07.25_20.59.26.png%3Falt%3Dmedia%26token%3Deacd8da0-60ae-4f7e-95fc-fddf17d78e4e&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=9b1bee86&#x26;sv=2" alt=""></div>
+<div align="center"><img src="../.gitbook/assets/publichnaya-ssylka-nastroiki.png" alt=""></div>
 
 {% hint style="info" %}
 Для корректной работы робота «Отправка файла» нельзя устанавливать пароль на файл.
