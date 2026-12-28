@@ -6,3 +6,4 @@
 
 После установки приложение **Олчат WABA** появится в левом меню портала.
 
+<figure><img src="../.gitbook/assets/{1F4602CB-9A40-4D01-AC7A-36BB74084A92}.png" alt=""><figcaption></figcaption></figure>
