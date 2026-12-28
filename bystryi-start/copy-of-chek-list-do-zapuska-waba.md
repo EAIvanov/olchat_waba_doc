@@ -14,7 +14,7 @@ hidden: true
 {% step %}
 **Создайте Facebook Business Manager / Meta Portfolio.**
 
-Для подключения WABA необходимо, чтобы был создан личный кабинет [Facebook Business Manager](https://business.facebook.com/) (далее — FBM) / Meta Portfolio, а также налажен доступ к Facebook (использование VPN (виртуальной частной сети) для пользователей из России).
+Для подключения WABA необходимо, чтобы был создан личный кабинет [Facebook Business Manager](https://business.facebook.com/) (далее — FBM) / Meta Portfolio, а также был доступ к Facebook (из России сайт может не открываться без VPN).
 
 Инструкция по созданию FBM:
 
