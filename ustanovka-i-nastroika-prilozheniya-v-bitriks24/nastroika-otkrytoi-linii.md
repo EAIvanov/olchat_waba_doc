@@ -26,7 +26,7 @@
 Если вы используете сценарий создания сделки, обратите внимание на настройку «Использовать активную сделку, не создавая новую». Если она не активна, будет создаваться новая сделка даже если вы пишете клиенту из действующей сделки. Рекомендуем активировать данную настройку, чтобы не создавались дубликаты сделок!
 {% endhint %}
 
-<figure><img src="https://docs.olchat.io/~gitbook/image?url=https%3A%2F%2F2213176759-files.gitbook.io%2F%7E%2Ffiles%2Fv0%2Fb%2Fgitbook-x-prod.appspot.com%2Fo%2Fspaces%252F-LcuJc7XlLhpPyLWZz1s%252Fuploads%252F2Ikn7yWUKNKE2ySfcBzO%252Fimage.png%3Falt%3Dmedia%26token%3D41b2f11c-d16f-41c9-881b-e89fb92bf343&#x26;width=768&#x26;dpr=4&#x26;quality=100&#x26;sign=5f0eab4f&#x26;sv=1" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/otkrytaya-liniya-sozdavat-sdelku.png" alt=""><figcaption></figcaption></figure>
 
 После этого нужно настроить автоматические действия.
 
